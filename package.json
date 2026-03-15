@@ -1,0 +1,12 @@
+{
+  "name": "kpb-service-website",
+  "version": "1.1.0",
+  "description": "KPB Service Company LLC — HVAC website with Vercel serverless contact form",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
